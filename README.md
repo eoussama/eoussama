@@ -15,8 +15,8 @@
 </a>
 
 <!-- writings:start -->
-<a href="https://ouss.es/p/blog/npx-ouss/"><img src="assets/dot-cross.svg" alt="" /></a>&ensp;[A business card in your terminal](https://ouss.es/p/blog/npx-ouss/ "How a one-file npm package became my business card, and why the name it holds matters more than the code.")&ensp;*20 July 2025*\
-<a href="https://ouss.es/p/blog/string-manipulation/"><img src="assets/dot-cross.svg" alt="" /></a>&ensp;[String manipulation](https://ouss.es/p/blog/string-manipulation/ "A beginner-friendly tutorial on everything about strings in Pawn, from declaring them to format specifiers.")&ensp;*29 May 2018*\
+<a href="https://ouss.es/p/posts/npx-ouss/"><img src="assets/dot-cross.svg" alt="" /></a>&ensp;[A business card in your terminal](https://ouss.es/p/posts/npx-ouss/ "How a one-file npm package became my business card, and why the name it holds matters more than the code.")&ensp;*20 July 2025*\
+<a href="https://ouss.es/p/posts/string-manipulation/"><img src="assets/dot-cross.svg" alt="" /></a>&ensp;[String manipulation](https://ouss.es/p/posts/string-manipulation/ "A beginner-friendly tutorial on everything about strings in Pawn, from declaring them to format specifiers.")&ensp;*29 May 2018*\
 <a href="https://to.ouss.es/posts"><img src="assets/dot-cross.svg" alt="" /></a>&ensp;[All 4 posts](https://to.ouss.es/posts), or follow them [by RSS](https://to.ouss.es/rss).
 <!-- writings:end -->
 
