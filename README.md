@@ -15,9 +15,9 @@
 </a>
 
 <!-- writings:start -->
-<a href="https://ouss.es/p/posts/npx-ouss/"><img src="assets/dot-cross.svg" alt="" /></a>&ensp;[A business card in your terminal](https://ouss.es/p/posts/npx-ouss/ "How a one-file npm package became my business card, and why the name it holds matters more than the code.")&ensp;*20 July 2025*\
-<a href="https://ouss.es/p/posts/string-manipulation/"><img src="assets/dot-cross.svg" alt="" /></a>&ensp;[String manipulation](https://ouss.es/p/posts/string-manipulation/ "A beginner-friendly tutorial on everything about strings in Pawn, from declaring them to format specifiers.")&ensp;*29 May 2018*\
-<a href="https://to.ouss.es/posts"><img src="assets/dot-cross.svg" alt="" /></a>&ensp;[All 4 posts](https://to.ouss.es/posts), or follow them [by RSS](https://to.ouss.es/rss).
+<a href="https://ouss.es/p/posts/tokens-and-nerves/"><img src="assets/dot-cross.svg" alt="" /></a>&ensp;[Don't spend tokens to save your nerves](https://ouss.es/p/posts/tokens-and-nerves/ "The popular advice is to stop watching the usage meter and just spend tokens. Why I don't buy it: who the meter is for, what the friction is good for, and what spending to avoid stress actually costs.")&ensp;*1 December 2026*\
+<a href="https://ouss.es/p/posts/agentic-coding/"><img src="assets/dot-cross.svg" alt="" /></a>&ensp;[Coding in the era of agentic coding](https://ouss.es/p/posts/agentic-coding/ "Agents now read the repo, run the checks and open the pull request. Past both the hype and the dismissal, what that changes, what it doesn't, and what we might lose when we stop writing code ourselves.")&ensp;*4 October 2026*\
+<a href="https://to.ouss.es/posts"><img src="assets/dot-cross.svg" alt="" /></a>&ensp;[All 27 posts](https://to.ouss.es/posts), or follow them [by RSS](https://to.ouss.es/rss).
 <!-- writings:end -->
 
 <a href="https://to.ouss.es/whereabouts">
